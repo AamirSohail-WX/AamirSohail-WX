@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Aamir Sohail 👋
 
-<!--
-**AamirSohail-WX/AamirSohail-WX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Web Development Student | Front-End Developer
 
-Here are some ideas to get you started:
+I'm a college engineering student learning web development and building projects to improve my skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 💻 HTML • CSS • JavaScript
+* ⚛️ Currently learning React
+* 🚀 Building projects and improving my development skills
+* 🎓 Engineering student
+* 💼 Web Development Intern at Wavonyx
+
+### 🛠️ Technologies
+
+**Frontend:** HTML, CSS, JavaScript
+**Tools:** Git, GitHub, VS Code
+**Currently Learning:** React
+
+### 🚀 Featured Projects
+
+* **Portfolio** — My personal developer portfolio
+* **GameZone** — A collection of browser games
+* **CreativeTech** — A responsive website project
+
+### 📚 Currently Learning
+
+* JavaScript
+* React
+* Modern Front-End Development
+
+### 🎯 My Goal
+
+To become a strong front-end developer by continuously learning, building projects, and gaining real-world experience.
+
+### 🔗 Connect With Me
+
+* [LinkedIn](https://www.linkedin.com/in/aamirs0hail/)
+* [Portfolio](https://aamirsohail-wx.github.io/Portfolio/home.html)
+
